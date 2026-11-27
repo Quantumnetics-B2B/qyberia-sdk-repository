@@ -1,0 +1,6 @@
+// Correlation demo only; NOT a QKD security check
+qubits 2;
+h 0;
+cx 0, 1;
+measure 0;
+measure 1;

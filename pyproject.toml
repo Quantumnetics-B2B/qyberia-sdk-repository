@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "qyberia-sdk"
+version = "0.1.0"
+description = "Experimental quantum-classical DSL and SDK for Quantumπetics"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+[project.scripts]
+qyb = "qyberia.cli:main"
+[tool.setuptools.packages.find]
+include = ["qyberia*"]
+
+[project.urls]
+Homepage = "https://quantumnetics.com/"
+Documentation = "https://quantumnetics.com/quantum-computing.html"
+Source = "https://github.com/Quantumnetics-B2B/qyberia-sdk-repository"

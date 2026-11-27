@@ -1,0 +1,4 @@
+// Quantum randomness experiment; not a chatbot implementation
+qubits 1;
+h 0;
+measure 0;
